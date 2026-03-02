@@ -15,7 +15,7 @@ namespace AppCalcularImc
             double peso = Convert.ToDouble(Txt_Peso.Text);
             double altura = Convert.ToDouble(Txt_Altura.Text);
 
-            double imc = Math.Round(peso / (altura * altura));
+            double imc = Math.Round(peso / (altura * altura), 2);
 
             if (imc < 18.5)
             {
